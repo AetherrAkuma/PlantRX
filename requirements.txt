@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+faiss-cpu
+sentence-transformers
+pydantic
+python-jose[cryptography]
+bcrypt==3.1.7
+passlib[bcrypt]
+python-multipart
